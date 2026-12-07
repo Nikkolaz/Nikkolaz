@@ -1,11 +1,11 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=200&section=header&text=Jorge%20Nicol%C3%A1s%20Echeverry&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Scalable%20APIs%20%26%20Minimalist%20UI&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=200&section=header&text=Jorge%20Nicol%C3%A1s%20Echeverry&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20Mobile%20Developer%20%7C%20Scalable%20APIs%20%26%20Minimalist%20UI&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 </div>
 
 <!-- TYPING ANIMATION -->
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=%C2%A1Hola!+Soy+Jorge+Nicol%C3%A1s+%F0%9F%91%8B;Full+Stack+Developer+%7C+Clean+Code;Arquitecturas+escalables+%26+UI+minimalista" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=%C2%A1Hola!+Soy+Jorge+Nicol%C3%A1s+%F0%9F%91%8B;Full+Stack+%26+Mobile+Developer;Arquitecturas+escalables+%26+UI+minimalista" alt="Typing SVG" /></a>
 </div>
 
 <!-- BADGES DE CONTACTO -->
@@ -20,7 +20,7 @@
 <!-- PRESENTACIÓN VISUAL -->
 ### 👋 Sobre mí
 
-Soy un **Desarrollador Full Stack** radicado en Bogotá, Colombia, enfocado en transformar ideas complejas en productos digitales rápidos, escalables y visualmente impecables. Cuido tanto la **arquitectura del backend** como cada detalle de la **experiencia de usuario**.
+Soy un **Desarrollador Full Stack & Mobile** radicado en Bogotá, Colombia, enfocado en transformar ideas complejas en productos digitales rápidos, escalables y visualmente impecables. Cuido tanto la **arquitectura del backend** como cada detalle de la **experiencia de usuario**.
 
 <br />
 
@@ -28,11 +28,11 @@ Soy un **Desarrollador Full Stack** radicado en Bogotá, Colombia, enfocado en t
   <tr>
     <td width="33%" align="center" valign="top">
       <h4>⚙️ Arquitectura</h4>
-      <sub>APIs escalables, sistemas desacoplados y código limpio listo para producción.</sub>
+      <sub>MVC, arquitectura por capas y basada en componentes. APIs escalables y sistemas desacoplados.</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>🎨 UI Minimalista</h4>
-      <sub>Interfaces modernas, fluidas e intuitivas donde cada detalle importa.</sub>
+      <h4>🎨 UI Web & Mobile</h4>
+      <sub>Interfaces modernas, fluidas e intuitivas en Web y Flutter donde cada detalle importa.</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <h4>🚀 Disponibilidad</h4>
@@ -43,31 +43,40 @@ Soy un **Desarrollador Full Stack** radicado en Bogotá, Colombia, enfocado en t
 
 ---
 
-### ⚡ Stack Tecnológico
+### ⚡ Stack Tecnológico & Arquitecturas
 
 <div align="center">
 
-**Frontend & UI**  
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind" /></a>
+**Frontend & Mobile**  
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,flutter,dart" /></a>
 
 <br /><br />
 
-**Backend & Arquitectura**  
+**Backend & APIs**  
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi,php,laravel,prisma" /></a>
 
 <br /><br />
 
-**Bases de Datos, DevOps & Automatización**  
+**Bases de Datos, DevOps & Herramientas**  
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git" /></a>
 
 <br />
 
+![Xcode](https://img.shields.io/badge/Xcode-1E293B?style=flat-square&logo=xcode&logoColor=147EFB)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927)
 ![Oracle](https://img.shields.io/badge/Oracle_DB-1E293B?style=flat-square&logo=oracle&logoColor=F80000)
 ![Power Platform](https://img.shields.io/badge/Power_Apps_%26_Automate-1E293B?style=flat-square&logo=powerapps&logoColor=742774)
 ![Dataverse](https://img.shields.io/badge/Dataverse-1E293B?style=flat-square&logo=microsoft&logoColor=00A4EF)
 ![n8n](https://img.shields.io/badge/n8n-1E293B?style=flat-square&logo=n8n&logoColor=EA4B71)
 ![Git Flow](https://img.shields.io/badge/Git_Flow-1E293B?style=flat-square&logo=git&logoColor=F05032)
+
+<br /><br />
+
+**Arquitecturas & Patrones**  
+![MVC](https://img.shields.io/badge/MVC_(Modelo--Vista--Controlador)-1E293B?style=flat-square&logoColor=3B82F6)
+![Arquitectura por Capas](https://img.shields.io/badge/Arquitectura_por_Capas-1E293B?style=flat-square&logoColor=3B82F6)
+![Arquitectura por Componentes](https://img.shields.io/badge/Arquitectura_por_Componentes-1E293B?style=flat-square&logoColor=3B82F6)
+![Sistemas Desacoplados](https://img.shields.io/badge/Sistemas_Desacoplados-1E293B?style=flat-square&logoColor=3B82F6)
 
 </div>
 
@@ -80,10 +89,10 @@ Soy un **Desarrollador Full Stack** radicado en Bogotá, Colombia, enfocado en t
     <td width="50%" valign="top">
       <h3>🪒 Elegant Cut</h3>
       <p>
-        Plataforma integral y desacoplada para la gestión de barberías. Incluye agendamiento en tiempo real, administración de servicios y un panel administrativo de alto rendimiento desplegado en contenedores.
+        Plataforma integral y desacoplada (web y móvil) para la gestión de barberías. Incluye agendamiento en tiempo real, administración de servicios y un panel administrativo de alto rendimiento desplegado en contenedores.
       </p>
       <p>
-        <code>React</code> <code>Vite</code> <code>NestJS</code> <code>Prisma</code> <code>MySQL</code> <code>Docker</code>
+        <code>React</code> <code>Flutter</code> <code>NestJS</code> <code>Prisma</code> <code>MySQL</code> <code>Docker</code>
       </p>
       <a href="#"><strong>Ver repositorio →</strong></a>
     </td>
