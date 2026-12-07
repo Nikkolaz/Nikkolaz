@@ -35,8 +35,8 @@ Soy un **Desarrollador Full Stack & Mobile** radicado en Bogotá, Colombia, enfo
       <sub>Interfaces modernas, fluidas e intuitivas en Web y Flutter donde cada detalle importa.</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>🚀 Disponibilidad</h4>
-      <sub>Abierto a proyectos desafiantes y nuevas oportunidades laborales.</sub>
+      <h4>🚀 Infraestructura & Deploy</h4>
+      <sub>Despliegue en contenedores Docker, servidores Linux/Ubuntu, máquinas virtuales y hosting productivo.</sub>
     </td>
   </tr>
 </table>
@@ -57,14 +57,17 @@ Soy un **Desarrollador Full Stack & Mobile** radicado en Bogotá, Colombia, enfo
 
 <br /><br />
 
-**Bases de Datos, DevOps & Herramientas**  
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git" /></a>
+**Bases de Datos, Infraestructura & Herramientas**  
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,ubuntu,git,postman,vscode" /></a>
 
 <br />
 
 ![Xcode](https://img.shields.io/badge/Xcode-1E293B?style=flat-square&logo=xcode&logoColor=147EFB)
+![DBeaver](https://img.shields.io/badge/DBeaver-1E293B?style=flat-square&logo=dbeaver&logoColor=382923)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927)
 ![Oracle](https://img.shields.io/badge/Oracle_DB-1E293B?style=flat-square&logo=oracle&logoColor=F80000)
+![Ubuntu VMs](https://img.shields.io/badge/Ubuntu_VMs-1E293B?style=flat-square&logo=ubuntu&logoColor=E95420)
+![BanaHosting](https://img.shields.io/badge/BanaHosting-1E293B?style=flat-square&logo=cpanel&logoColor=FF6C2C)
 ![Power Platform](https://img.shields.io/badge/Power_Apps_%26_Automate-1E293B?style=flat-square&logo=powerapps&logoColor=742774)
 ![Dataverse](https://img.shields.io/badge/Dataverse-1E293B?style=flat-square&logo=microsoft&logoColor=00A4EF)
 ![n8n](https://img.shields.io/badge/n8n-1E293B?style=flat-square&logo=n8n&logoColor=EA4B71)
@@ -137,6 +140,4 @@ Soy un **Desarrollador Full Stack & Mobile** radicado en Bogotá, Colombia, enfo
 ---
 
 <!-- FOOTER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" width="100%" />
-</div>
+<div align
