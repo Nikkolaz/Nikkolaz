@@ -20,17 +20,26 @@
 <!-- PRESENTACIÓN VISUAL -->
 ### 👋 Sobre mí
 
-Soy un **Desarrollador Full Stack** enfocado en transformar ideas complejas en productos digitales rápidos, escalables y visualmente impecables. Me apasiona cuidar tanto la **arquitectura del backend** como cada detalle de la **experiencia de usuario**.
+Soy un **Desarrollador Full Stack** radicado en Bogotá, Colombia, enfocado en transformar ideas complejas en productos digitales rápidos, escalables y visualmente impecables. Cuido tanto la **arquitectura del backend** como cada detalle de la **experiencia de usuario**.
 
-```typescript
-const jorge = {
-  ubicacion: "Bogotá, Colombia 🇨🇴",
-  rol: "Full Stack Developer",
-  enfoque: ["APIs Escalables", "Arquitectura Desacoplada", "UI Minimalista"],
-  filosofia: "Código limpio por dentro, experiencia fluida por fuera.",
-  disponiblePara: "Proyectos desafiantes y oportunidades laborales 🚀",
-};
-```
+<br />
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h4>⚙️ Arquitectura</h4>
+      <sub>APIs escalables, sistemas desacoplados y código limpio listo para producción.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>🎨 UI Minimalista</h4>
+      <sub>Interfaces modernas, fluidas e intuitivas donde cada detalle importa.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>🚀 Disponibilidad</h4>
+      <sub>Abierto a proyectos desafiantes y nuevas oportunidades laborales.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
