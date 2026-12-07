@@ -23,13 +23,13 @@ Asegura el éxito de tu próximo proyecto o conversemos sobre oportunidades labo
 
 #### **Backend & APIs**
 ⚙️ *Construcción de arquitecturas escalables, seguras y eficientes.*
-- **Entornos & Frameworks:** Node.js, NestJS, Python (FastAPI)
-- **Bases de Datos:** PostgreSQL, MySQL, SQL Server (Modelado y Normalización de Datos)
+- **Entornos & Frameworks:** Node.js, NestJS, Python (FastAPI), PHP (Laravel)
+- **Bases de Datos:** PostgreSQL, MySQL, SQL Server, Oracle (Modelado y Normalización de Datos)
 
 #### **Herramientas & Metodologías**
 🛠️ *Flujo de trabajo ágil y profesional.*
 - **Control de Versiones:** Git (Metodología Git Flow)
-- **Automatización & Cloud:** Power Apps, Power Automate, Dataverse
+- **Automatización & Cloud:** Power Apps, Power Automate, Dataverse, N8N
 
 ---
 
