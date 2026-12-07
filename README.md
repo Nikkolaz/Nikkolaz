@@ -94,7 +94,7 @@ Soy un **Desarrollador Full Stack & Mobile** radicado en Bogotá, Colombia, enfo
       <p>
         <code>React</code> <code>Flutter</code> <code>NestJS</code> <code>Prisma</code> <code>MySQL</code> <code>Docker</code>
       </p>
-      <a href="#"><strong>Ver repositorio →</strong></a>
+      <a href="https://github.com/Nikkolaz?tab=repositories"><strong>Ver en GitHub →</strong></a>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 Camaras-bot</h3>
@@ -104,7 +104,7 @@ Soy un **Desarrollador Full Stack & Mobile** radicado en Bogotá, Colombia, enfo
       <p>
         <code>Python</code> <code>FastAPI</code> <code>REST API</code> <code>Automatización</code>
       </p>
-      <a href="#"><strong>Ver repositorio →</strong></a>
+      <a href="https://github.com/Nikkolaz?tab=repositories"><strong>Ver en GitHub →</strong></a>
     </td>
   </tr>
   <tr>
@@ -116,7 +116,7 @@ Soy un **Desarrollador Full Stack & Mobile** radicado en Bogotá, Colombia, enfo
       <p>
         <code>SQL Server</code> <code>Modelado de Datos</code> <code>Normalización</code> <code>Arquitectura Backend</code>
       </p>
-      <a href="#"><strong>Ver detalles →</strong></a>
+      <sub>🔒 Repositorio privado / Proyecto corporativo</sub>
     </td>
   </tr>
 </table>
